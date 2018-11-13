@@ -220,41 +220,31 @@
 `输出数据示例` 
 ```
 {
-  "code": 200,
-  "msg": "成功",
-  "data": {
-    "id": 79,
-    "name": "长虹",
+   "name": "长虹",
     "address": "绵阳",
     "phone": "08251112222",
     "creditCode": "chang",
     "businessLicenseImg": "CHANGHONG",
     "legalPerson": "小三",
-    "gmtCreate": "2018-11-13T02:57:23.000+0000",
-    "gmtModified": "2018-11-13T02:57:23.000+0000",
-    "state": 0
-  }
+    "userName":"小三",
+    "passWord":"123456",
+    "phone":"13100000000"
+    "eMeil":"972325986@qq.com"
 }
 ```
 `输出列表` 
 ```
 {
-  "code": 状态码,
-  "msg": 信息,
-  "data": [
-    {
-      "id":id,
-      "name": 名称,
-      "address": 地址,
-      "phone": 企业电话号码,
-      "creditCode": 统一信用代码,
-      "businessLicenseImg":营业执照,
-      "legalPerson": 法人代表,
-      "gmtCreate": 创建时间,
-      "gmtModified": 更新时间,
-      "state": 0
-    }
-  ]
+    "name":企业名称,
+    "address": 企业地址,
+    "phone": 企业电话号码,
+    "creditCode": 同一信用代码,
+    "businessLicenseImg":营业执照,
+    "legalPerson":法人代表,
+    "userName":用户名,
+    "passWord":密码,
+    "phone":用户电话号码
+    "eMeil":用户邮箱
 }
 
 ```
