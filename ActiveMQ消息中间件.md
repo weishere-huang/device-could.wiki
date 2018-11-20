@@ -10,14 +10,17 @@ spring.activemq.pool.enabled=false
 
 pom文件中添加依赖如下
 
-  <!-- activeMQ工具组件 -->
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-activemq</artifactId>
-        </dependency>
-
+```
+<!-- activeMQ工具组件 -->
+<dependency>
+  <groupId>org.springframework.boot</groupId>
+  <artifactId>spring-boot-starter-activemq</artifactId>
+</dependency>
+```
 
 消息生产者demo
+
+```
 @Service("producer")  
 public class Producer {
     @Autowired
@@ -28,8 +31,10 @@ public class Producer {
         jmsTemplate.convertAndSend(destination, message);
     }
 }
-
+```
 消息消费者
+
+```
 @Component
 public class Consumer {
     // 使用JmsListener配置消费者监听的队列，其中text是接收到的消息
@@ -38,9 +43,11 @@ public class Consumer {
         System.out.println("Consumer收到的消息为:" + text);
     }
 }
-
+```
 
 测试用例
+
+```
 @RunWith(SpringRunner.class)
 @SpringBootTest
 public class SpringbootJmsApplicationTests {
@@ -57,4 +64,5 @@ public class SpringbootJmsApplicationTests {
 			producer.sendMessage(destination, "发送了第" + i + "条消息");
 		}
 	}
-
+}
+```
