@@ -30,7 +30,28 @@
     "organizeCode": "1003002001",
     "roleCode": "JS1545629096564",
     "permissionUrl": [
-        权限相关数据
+        {
+        "module": "employee_lookup",
+        "permissionItem": [
+          "employee_add",
+          "employee_modification",
+          "employee_delete",
+          "employee_enable",
+          "employee_disabled"
+        ]
+      },
+      {
+        "module": "employee_add_lookup",
+        "permissionItem": [
+          "employee_add_save"
+        ]
+      },
+      {
+        "module": "employee_modification_lookup",
+        "permissionItem": [
+          "employee_modification_save"
+        ]
+      }
     ],
     "name": "杨二娃 ",
     "roleName": "CTO",
