@@ -96,3 +96,36 @@
 }
 
 ```
+
+---
+## 3、修改手机号
+请求地址 :http://localhost:8080/user/updatePhone
+
+请求类型：post
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+| oldPhone| String |用户旧电话号码| 否 |
+| newPhone| String |用户新电话号码| 否 |
+| verifyCode| Integer|验证码| 否 |
+
+
+`输入数据示例`
+```
+{
+"oldPhone":"18800000000",
+"newPhone":"18180484843",
+"verifyCode":1014
+}
+```
+`输出数据示例` 
+```
+{
+  "code": 200,
+  "msg": "成功",
+  "data": null
+}
+
+```
