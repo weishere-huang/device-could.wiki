@@ -1,9 +1,9 @@
 
 ---
 ## 1、工单列表
-请求地址 :http://localhost:8080/organize/employeeByCode
+请求地址 :http://localhost:8080/maintenanceWork/appWorkList
 
-请求类型：post
+请求类型：get
 
 `入参列表` 
 
@@ -58,6 +58,80 @@
     },
     "numberOfElements": 1,
     "first": true
+  }
+}
+```
+
+
+---
+## 2、工单签到||完成
+请求地址 :http://localhost:8080/maintenanceWork/appWorkRegister
+
+请求类型：post
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+| workId|long|工单id| 否|
+| createTime| date-time|签到时间| 否|
+| endTime| date-time|结束时间（执行签到时可空）| 是|
+| address| string|地址| 否|
+| state| integer|签到状态（0：签到 1：完成）| 否|
+
+
+`输入数据示例`
+```
+{
+"workId":628336,
+"createTime":2019/1/24
+"endTime":2019/1/24
+"address":四川省
+"state":1
+}
+```
+`输出数据示例` 
+```
+{
+  "code": 200,
+  "msg": "成功",
+  "data": null
+}
+```
+
+
+
+---
+## 3、获取工单签到信息
+请求地址 :http://localhost:8080/maintenanceWork/appWorkRegisterInfo
+
+请求类型：post
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+| workId|long|工单id| 否|
+`输入数据示例`
+```
+{
+"workId":626559
+}
+```
+`输出数据示例` 
+```
+{
+  "code": 200,
+  "msg": "成功",
+  "data": {
+    "id": 649578,
+    "workId": 626559,
+    "gmtCreate": "2019-01-23 16:00:00",
+    "gmtFinish": "2019-01-23 16:00:00",
+    "builderId": 623620,
+    "builder": "杨二娃 ",
+    "address": "四川长虹科技大厦",
+    "state": 1
   }
 }
 ```
