@@ -172,6 +172,7 @@
 |入参| 数据类型| 描述 | 可空| 
 |--|--|--|--|
 | organizeCode| String |组织机构代码| 否 |
+| condition| String |模糊查询关键字| 是 |
 | page| String |初始页码| 是|
 | size| Integer|每页数量| 是|
 
