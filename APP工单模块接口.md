@@ -150,6 +150,7 @@
 | workId|long|工单id| 否|
 | sustainedTime|Integer|持续时间| 否|
 | desc|String|简介| 否|
+```
 `输入数据示例`
 ```
 {
@@ -158,25 +159,25 @@
 "desc":已处理
 "workSheetMaterialDTOS":[
 {
-"materielNo":"qw111000"
-"materielName":"螺丝"
-"materielModel":"qw111000"
-"planCount":"5"
-"actualCount":"5"
-"unit":"个"
-"price":"100"
-"supplier":"长虹制造"
-},{
-"materielNo":"qw111000"
-"materielName":"螺丝"
-"materielModel":"qw111000"
-"planCount":"5"
-"actualCount":"5"
-"unit":"个"
-"price":"100"
-"supplier":"长虹制造"
-}
-]
+ "materielNo":"qw111000"
+ "materielName":"螺丝"
+ "materielModel":"qw111000"
+ "planCount":"5"
+ "actualCount":"5"
+ "unit":"个"
+ "price":"100"
+ "supplier":"长虹制造"
+ },{
+ "materielNo":"qw111000"
+ "materielName":"螺丝"
+ "materielModel":"qw111000"
+ "planCount":"5"
+ "actualCount":"5"
+ "unit":"个"
+ "price":"100"
+ "supplier":"长虹制造"
+ }
+ ]
 }
 ```
 `输出数据示例` 
