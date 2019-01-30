@@ -154,23 +154,21 @@
 ```
 {
 "workId":626559
-"workId":626559
+"sustainedTime":1
+"desc":已处理
 }
 ```
 `输出数据示例` 
 ```
 {
+  "code": 400,
+  "msg": "对不起，当前工单还有人员未完成",
+  "data": null
+}
+```
+{
   "code": 200,
-  "msg": "成功",
-  "data": {
-    "id": 649578,
-    "workId": 626559,
-    "gmtCreate": "2019-01-23 16:00:00",
-    "gmtFinish": "2019-01-23 16:00:00",
-    "builderId": 623620,
-    "builder": "杨二娃 ",
-    "address": "四川长虹科技大厦",
-    "state": 1
-  }
+  "msg": "工单完成",
+  "data": null
 }
 ```
