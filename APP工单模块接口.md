@@ -135,3 +135,42 @@
   }
 }
 ```
+
+
+---
+## 3、工单完成提交
+请求地址 :http://localhost:8080/maintenanceWork/appWorkFinish
+
+请求类型：post
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+| workId|long|工单id| 否|
+| sustainedTime|Integer|持续时间| 否|
+| desc|String|简介| 否|
+`输入数据示例`
+```
+{
+"workId":626559
+"workId":626559
+}
+```
+`输出数据示例` 
+```
+{
+  "code": 200,
+  "msg": "成功",
+  "data": {
+    "id": 649578,
+    "workId": 626559,
+    "gmtCreate": "2019-01-23 16:00:00",
+    "gmtFinish": "2019-01-23 16:00:00",
+    "builderId": 623620,
+    "builder": "杨二娃 ",
+    "address": "四川长虹科技大厦",
+    "state": 1
+  }
+}
+```
