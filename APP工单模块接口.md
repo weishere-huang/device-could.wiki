@@ -153,7 +153,7 @@
 | workId|long|工单id| 否|
 | sustainedTime|Integer|持续时间| 否|
 | desc|String|简介| 否|
-  
+| workSheetMaterialDTOS|String|物料集合字符串| 否|
 
 
 `输入数据示例`
