@@ -27,7 +27,7 @@
     "versionType": 1,
     "gmtModified": "2019-02-20T06:59:22.000+0000",
     "updateUrl": "192.168.1.104:8080",
-    "isOk": false,
+    "isOk": false(false非最新版本),
     "versionData": "测试",
     "id": 3,
     "state": 1,
