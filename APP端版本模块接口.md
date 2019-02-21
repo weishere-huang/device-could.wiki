@@ -37,3 +37,42 @@
 }
 ```
 
+
+---
+## 1、版本信息上传
+请求地址 :http://localhost:8080/version/saveVersion
+
+请求类型：post
+
+`入参列表` 
+
+|入参| 数据类型| 描述 | 可空| 
+|--|--|--|--|
+| versionCode| Integer |版本号| 否|
+| versionData| string |版本信息| 否|
+| updateUrl| string |更新地址| 否|
+| gmtCreate| date-time |创建时间| 否|
+| gmtModified| date-time |编辑时间| 否|
+| state| Integer |状态| 否|
+
+`输入数据示例`
+```
+{
+"versionCode":101
+"versionData":"测试版本"
+"updateUrl":"192.168.1.104"
+"gmtCreate":"2019/01/01"
+"gmtModified":"2019/01/03"
+"state":1
+}
+```
+`输出数据示例` 
+```
+{
+  "code": 200,
+  "msg": "成功",
+  "data": null
+}
+
+```
+
