@@ -10,7 +10,7 @@
 |入参| 数据类型| 描述 | 可空| 
 |--|--|--|--|
 | versionCode| Integer |版本号| 否 |
-| versionType| Integer |版本类型| 是|
+| versionType| Integer |版本类型(安卓 1 ，IOS传2)| 是|
 
 
 `输入数据示例`
