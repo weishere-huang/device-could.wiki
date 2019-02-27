@@ -9,13 +9,15 @@
 
 |入参| 数据类型| 描述 | 可空| 
 |--|--|--|--|
-| versionCode| Integer |版本号| 是|
+| versionCode| Integer |版本号| 否 |
+| versionType| Integer |版本类型| 是|
 
 
 `输入数据示例`
 ```
 {
 "versionCode":101
+"versionType":1
 }
 ```
 `输出数据示例` 
