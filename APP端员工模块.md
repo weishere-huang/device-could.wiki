@@ -109,15 +109,16 @@
 |--|--|--|--|
 | oldPhone| String |用户旧电话号码| 否 |
 | newPhone| String |用户新电话号码| 否 |
-| verifyCode| Integer|验证码| 否 |
-
+| oldVerifyCode| Integer|旧验证码| 否 |
+| newVerifyCode| Integer|新验证码| 否 |
 
 `输入数据示例`
 ```
 {
 "oldPhone":"18800000000",
 "newPhone":"18180484843",
-"verifyCode":1014
+"oldVerifyCode":1014
+"newVerifyCode":1014
 }
 ```
 `输出数据示例` 
@@ -131,7 +132,7 @@
 ```
 
 ---
-## 3、修改密码
+## 4、修改密码
 请求地址 :http://localhost:8080/user/updatePwd
 
 请求类型：post
@@ -162,7 +163,7 @@
 
 
 ---
-## 4、通过组织机构代码查询员工信息
+## 5、通过组织机构代码查询员工信息
 请求地址 :http://localhost:8080/organize/employeeByCode
 
 请求类型：post
