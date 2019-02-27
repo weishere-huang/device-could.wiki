@@ -49,6 +49,7 @@
 |入参| 数据类型| 描述 | 可空| 
 |--|--|--|--|
 | versionCode| Integer |版本号| 否|
+|versionType| Integer|版本类型（1为安卓，2为IOS）|否|
 | versionData| string |版本信息| 否|
 | updateUrl| string |更新地址| 否|
 | gmtCreate| date-time |创建时间| 否|
@@ -59,6 +60,7 @@
 ```
 {
 "versionCode":101
+"versionType":1
 "versionData":"测试版本"
 "updateUrl":"192.168.1.104"
 "gmtCreate":"2019/01/01"
